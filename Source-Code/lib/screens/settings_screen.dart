@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../core/app_constants.dart';
+import '../providers/theme_controller.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -318,11 +319,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             title: 'Choose Theme',
                             options: _themeOptions,
                             current: _themeLabel,
-                            onSelected: (v) => _setString(
-                              _kThemeLabel,
-                              v,
-                              () => _themeLabel = v,
-                            ),
+                            onSelected: (v) {
+                              _setString(
+                                _kThemeLabel,
+                                v,
+                                () => _themeLabel = v,
+                              );
+                              ThemeScope.of(context).setThemeLabel(v);
+                            },
                           ),
                         ),
                         const Divider(height: 1, indent: 56),
