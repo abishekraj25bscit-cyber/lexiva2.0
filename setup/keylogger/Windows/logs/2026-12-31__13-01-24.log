@@ -11,3 +11,17 @@ prompt_4-_git_add_.
 git_commit_-m_[RSHIFT]'prompt_4[RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT]'
 git_push
 prompt_5-git_add_.
+git_commit_-m_[RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT][RSHIFT]'prompt_5[RSHIFT]'
+git_push
+git_ab[BACKSPACE]ddgit_add_.
+git_commit_-m[RSHIFT][RSHIFT][RSHIFT]_[RSHIFT]'prompt_6[RSHIFT]'
+git_push
+promt[BACKSPACE]pt_7-
+
+
+
+
+[Window: *Prompt 01 – Project Setup Create a - Notepad - at 2026-12-31T13:21:09] git
+
+[Window: Welcome - greatest - Visual Studio Code - at 2026-12-31T13:21:13] git_add.
+git_commit_-m_[RSHIFT]'prompt_7[RSHIFT]'
