@@ -19,3 +19,6 @@ prompt_18-git_add_.
 git_commit_-m[RSHIFT]'prompt_18[RSHIFT]'
 git_push
 prompt_19-git_add_.
+git_commit_-m[RSHIFT]'prompt_19[RSHIFT]'
+git_push
+prompt_20-git_add_.
