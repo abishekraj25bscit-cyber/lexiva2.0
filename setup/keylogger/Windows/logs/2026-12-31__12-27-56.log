@@ -88,3 +88,15 @@ give_in_a_simple_two_line_prompts_with_25_prompts_with_d[BACKSPACE]fli[BACKSPACE
 git_commit_-k[BACKSPACE]m_[RSHIFT]'prompt_1[BACKSPACE][BACKSPACE]_1[RSHIFT]'
 git_push
 [LCONTROL][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT]`git_add_.
+git_commit_-m_[LSHIFT]'[LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT][LSHIFT]Prompt_1[LSHIFT]'
+git_push
+
+
+[Window: New repository — Mozilla Firefox - at 2026-12-31T12:56:05] lexiva2.0
+
+[Window: Welcome - greatest - Visual Studio Code - at 2026-12-31T12:56:39] git_[DOWN][DOWN][DOWN][DOWN]git_remote_set-url_orif[BACKSPACE]gin_[LCONTROL]v
+git_remote_-v
+git_add_.
+git_commit_-m_[RSHIFT]'prompt_1[RSHIFT]'
+git_branch_-[CAPSLOCK]M[CAPSLOCK]_main
+git_o[BACKSPACE]push_-u_origin_main
