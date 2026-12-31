@@ -7,6 +7,7 @@ import 'screens/auth/register_screen.dart';
 import 'screens/main_shell.dart';
 import 'screens/onboarding_screen.dart';
 import 'screens/search_screen.dart';
+import 'screens/settings_screen.dart';
 import 'screens/splash_screen.dart';
 import 'theme/app_theme.dart';
 
@@ -29,6 +30,7 @@ class LexivaApp extends StatelessWidget {
         AppRoutes.register: (context) => const RegisterScreen(),
         AppRoutes.home: (context) => const MainShell(),
         AppRoutes.search: (context) => const SearchScreen(),
+        AppRoutes.settings: (context) => const SettingsScreen(),
       },
     );
   }

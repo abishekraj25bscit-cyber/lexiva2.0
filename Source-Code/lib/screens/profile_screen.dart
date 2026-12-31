@@ -225,6 +225,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
       appBar: AppBar(
         title: const Text('Profile'),
         actions: [
+          IconButton(
+            tooltip: 'Settings',
+            icon: const Icon(Icons.settings_outlined),
+            onPressed: () =>
+                Navigator.of(context).pushNamed(AppRoutes.settings),
+          ),
           TextButton.icon(
             onPressed: _showEditProfileSheet,
             icon: const Icon(Icons.edit_outlined, size: 18),
