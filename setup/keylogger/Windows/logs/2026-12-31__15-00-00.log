@@ -13,3 +13,6 @@ prompt_16-git_add_.
 git_commiy[BACKSPACE]t_-m[RSHIFT]'prompt_16[RSHIFT]'
 gp[BACKSPACE]it_push
 prompt_17-git_add_.
+git_commit_-m[RSHIFT]'pron[BACKSPACE]mpt_17[RSHIFT]'
+git_push
+prompt_18-git_add_.
