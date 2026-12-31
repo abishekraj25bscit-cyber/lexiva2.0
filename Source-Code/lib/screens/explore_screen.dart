@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../routes/app_routes.dart';
 import '../theme/app_colors.dart';
 
 class ExploreScreen extends StatelessWidget {
@@ -19,7 +20,17 @@ class ExploreScreen extends StatelessWidget {
     final colors = theme.colorScheme;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Explore')),
+      appBar: AppBar(
+        title: const Text('Explore'),
+        actions: [
+          IconButton(
+            tooltip: 'Search',
+            icon: const Icon(Icons.search_rounded),
+            onPressed: () =>
+                Navigator.of(context).pushNamed(AppRoutes.search),
+          ),
+        ],
+      ),
       body: SafeArea(
         child: ListView(
           padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
