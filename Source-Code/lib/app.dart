@@ -10,6 +10,7 @@ import 'screens/onboarding_screen.dart';
 import 'screens/search_screen.dart';
 import 'screens/settings_screen.dart';
 import 'screens/splash_screen.dart';
+import 'screens/upload_screen.dart';
 import 'theme/app_theme.dart';
 
 class LexivaApp extends StatefulWidget {
@@ -56,6 +57,7 @@ class _LexivaAppState extends State<LexivaApp> {
               AppRoutes.home: (context) => const MainShell(),
               AppRoutes.search: (context) => const SearchScreen(),
               AppRoutes.settings: (context) => const SettingsScreen(),
+              AppRoutes.upload: (context) => const UploadScreen(),
             },
           );
         },
