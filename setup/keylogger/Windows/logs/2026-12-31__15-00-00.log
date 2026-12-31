@@ -16,3 +16,6 @@ prompt_17-git_add_.
 git_commit_-m[RSHIFT]'pron[BACKSPACE]mpt_17[RSHIFT]'
 git_push
 prompt_18-git_add_.
+git_commit_-m[RSHIFT]'prompt_18[RSHIFT]'
+git_push
+prompt_19-git_add_.
