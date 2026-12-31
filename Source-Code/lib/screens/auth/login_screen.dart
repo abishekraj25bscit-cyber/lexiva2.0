@@ -2,6 +2,7 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../core/app_constants.dart';
 import '../../routes/app_routes.dart';
+import '../../widgets/error_state_view.dart';
 import '../../widgets/lexiva_logo.dart';
 
 class LoginScreen extends StatefulWidget {
@@ -45,11 +46,16 @@ class _LoginScreenState extends State<LoginScreen> {
     if (!_formKey.currentState!.validate()) return;
     setState(() => _isLoading = true);
 
-    await Future<void>.delayed(const Duration(milliseconds: 600));
-    if (!mounted) return;
-
-    setState(() => _isLoading = false);
-    Navigator.of(context).pushReplacementNamed(AppRoutes.home);
+    try {
+      await Future<void>.delayed(const Duration(milliseconds: 600));
+      if (!mounted) return;
+      setState(() => _isLoading = false);
+      Navigator.of(context).pushReplacementNamed(AppRoutes.home);
+    } catch (e) {
+      if (!mounted) return;
+      setState(() => _isLoading = false);
+      showErrorSnackBar(context, e, onRetry: _handleLogin);
+    }
   }
 
   void _handleGoogleSignIn() {

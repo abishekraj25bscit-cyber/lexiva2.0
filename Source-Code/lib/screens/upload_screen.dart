@@ -1,8 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../core/app_error.dart';
 import '../models/uploaded_file.dart';
 import '../services/storage_service.dart';
 import '../theme/app_colors.dart';
+import '../widgets/error_state_view.dart';
 
 class UploadScreen extends StatefulWidget {
   const UploadScreen({super.key});
@@ -85,10 +87,16 @@ class _UploadScreenState extends State<UploadScreen> {
       );
     } catch (e) {
       if (!mounted) return;
+      final appError = AppError.from(e);
       setState(() {
         _isUploading = false;
-        _errorMessage = e.toString();
+        _errorMessage = appError.message;
       });
+      showErrorSnackBar(
+        context,
+        appError,
+        onRetry: appError.canRetry ? _uploadSelected : null,
+      );
     }
   }
 
