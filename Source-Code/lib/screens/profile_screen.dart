@@ -422,7 +422,16 @@ class _ProfileTile extends StatelessWidget {
               ),
             )
           : Icon(Icons.chevron_right_rounded, color: colors.onSurfaceVariant),
-      onTap: () {},
+      onTap: () {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(
+            content: Text(
+              trailingText != null ? '$title: $trailingText' : 'Opening $title...',
+            ),
+            behavior: SnackBarBehavior.floating,
+          ),
+        );
+      },
     );
   }
 }

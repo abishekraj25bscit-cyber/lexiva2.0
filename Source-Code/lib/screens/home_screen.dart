@@ -98,6 +98,10 @@ class _HomeScreenState extends State<HomeScreen>
   }
 
   void _onFeatureTap(_FeatureItem item) {
+    if (item.title == 'Saved Items') {
+      Navigator.of(context).pushNamed('/upload');
+      return;
+    }
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
         content: Text('Opening ${item.title}...'),
